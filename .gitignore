@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+received_files/
+.vscode/
+.idea/
+*.log
